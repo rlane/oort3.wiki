@@ -1,1 +1,7 @@
-Welcome to the oort3 wiki!
+Oort is a "programming game" where you write [Rust](https://www.rust-lang.org) code to control a fleet of spaceships. Your code is responsible for the engines, weapons, radar, and communications of ships ranging from tiny missiles to massive cruisers.
+
+## Getting Started
+
+Oort includes a series of tutorials you can access from the select box in the top-right of the screen, or you can use this link to jump to the [first tutorial](https://oort.rs/scenario/tutorial01). The built-in editor will be populated with starter code that has a comment describing the objective. Right-clicking in the editor brings up a menu with commands to execute the current code, reload the starter code, load a solution (for tutorials), and more. The first couple of tutorials are very simple (uncomment the provided code) but you should expect the difficulty to ramp up quickly. At the end of the tutorials you should have an AI that is becoming competitive in the "tournament" scenarios including [furball](https://oort.rs/scenario/furball), [fleet](https://oort.rs/scenario/fleet), and [belt](https://oort.rs/scenario/belt).
+
+For an introduction to the language check out [Rust By Example](https://doc.rust-lang.org/stable/rust-by-example/). Only basic Rust knowledge is required to play the game.
