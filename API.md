@@ -1,19 +1,42 @@
-The starter code for each scenario includes a Ship struct with a tick method that the game will call 60 times per second. You can also store state in this struct which can be initialized in new and accessed with self.field_name.
+# Starter Code
 
-All interactions between your AI and the game are done using the functions listed below. Many of these functions take or return Vec2, which is a 2-dimensional double-precision vector type.
+Oort expects your code to have a `Ship` type with a `tick` method. Each tutorial provides some starter code which includes this:
+
+```rust
+use crate::prelude::*;
+
+pub struct Ship {}
+
+impl Ship {
+    pub fn new() -> Ship {
+        Ship {}
+    }
+
+    pub fn tick(&mut self) {
+    }
+}
+```
+
+The game will call your `new` function when a ship is created and then call `tick` 60 times per second during the simulation.
+
+`struct Ship` is useful for storing any state that needs to persist between ticks. `enum Ship` works too and can be helpful when this state differs between ship classes.
+
+The starter code for each scenario includes a Ship struct with a tick method that the game will call 60 times per second. You can also store 
+
+# Subsystems
 
 ## Ship Status and Control
 
-- class() → Class: Returns the ship class.
-- position() → Vec2: Get the current position in meters.
-- velocity() → Vec2: Get the current velocity in m/s.
-- heading() → f64: Get the current heading in radians.
-- angular_velocity() → f64: Get the current angular velocity in radians/s.
-- accelerate(acceleration: Vec2): Linear acceleration. X axis is forward/back, Y axis is left/right. Units are m/s².
-- max_acceleration() -> Vec2: Maximum linear acceleration.
-- torque(acceleration: f64): Angular acceleration. Unit is radians/s².
-- max_angular_acceleration() -> f64: Maximum angular acceleration.
-- energy() -> f64: Available energy in Joules.
+- `class() → Class`: Returns the ship class.
+- `position() → Vec2`: Get the current position in meters.
+- `velocity() → Vec2`: Get the current velocity in m/s.
+- `heading() → f64`: Get the current heading in radians.
+- `angular_velocity() → f64`: Get the current angular velocity in radians/s.
+- `accelerate(acceleration: Vec2)`: Linear acceleration. X axis is forward/back, Y axis is left/right. Units are m/s².
+- `max_acceleration() -> Vec2`: Maximum linear acceleration.
+- `torque(acceleration: f64)`: Angular acceleration. Unit is radians/s².
+- `max_angular_acceleration() -> f64`: Maximum angular acceleration.
+- `energy() -> f64`: Available energy in Joules.
 
 ## Weapons
 
