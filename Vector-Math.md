@@ -36,3 +36,16 @@ All angles are in radians, and are relative to the positive X axis. For example:
 - `vec2(1.0, 0.0).angle() == 0.0  // Pointing east`
 - `vec2(0.0, 1.0).angle() == PI / 2.0  // Pointing north`
 - `vec2(1.0, 0.0).rotate(PI / 2.0) == PI / 2.0  // Pointing north`
+
+Examples:
+
+```rust
+// Accelerate towards position "p"
+accelerate(p - position());
+
+// Get the angle between your ship and another position "p"
+let angle = (p - position()).angle();
+
+// Turn to point at "angle"
+turn(angle_diff(heading(), angle));
+```
