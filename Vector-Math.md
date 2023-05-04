@@ -2,7 +2,9 @@ Two-dimensional floating point vectors (Vec2) are ubiquitous
 in Oort and are used to represent positions, velocities, accelerations, etc.
 
 [API reference for Vec2](https://docs.rs/oort_api/latest/oort_api/prelude/struct.Vec2.html)
+
 [Cartesian coordinate system](https://simple.wikipedia.org/wiki/Cartesian_coordinate_system)
+
 [Angles in the Cartesian coordinate system](https://www.the-mathroom.ca/trig/tr4/tr4.htm)
 
 Quick reference:
