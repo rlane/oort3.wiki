@@ -1,3 +1,4 @@
 - [**Home**](https://github.com/rlane/oort3/wiki)
 - [**Vector Math**](https://github.com/rlane/oort3/wiki/Vector-Math)
+- [**Advanced Topics**](https://github.com/rlane/oort3/wiki/Advanced-Topics)
 - [**Tournament Results**](https://github.com/rlane/oort3/wiki/Tournament-Results)
