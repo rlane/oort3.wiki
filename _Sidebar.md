@@ -1,3 +1,3 @@
-- [Home](https://github.com/rlane/oort3/wiki)
-- [Vector Math](https://github.com/rlane/oort3/wiki/Vector-Math)
-- [Tournament Results](https://github.com/rlane/oort3/wiki/Tournament-Results)
+- [**Home**](https://github.com/rlane/oort3/wiki)
+- [**Vector Math**](https://github.com/rlane/oort3/wiki/Vector-Math)
+- [**Tournament Results**](https://github.com/rlane/oort3/wiki/Tournament-Results)
