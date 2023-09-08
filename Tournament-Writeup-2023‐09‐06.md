@@ -14,6 +14,38 @@ The missiles are more sophisticated than the fighter (since this AI was original
 
 I think this AI was successful due to it being able to shoot down enemy missiles and get to close range. Against some opponents this resulted in gun kills and others were pushed off the edge of the world. There's a lot of room for improvement in this AI around its use of radar and positioning. I think it was able to find enemy fighters largely by following the trail of missiles fired at it.
 
+# sought-ant
+
+TODO
+
+# hopeful-quail
+
+## Radar
+
+Both fighter and missile just scan in a circle repeatedly until they find a target.
+When a target is found the radar is focused on the target and scaled to the smallest value such that that the perpendicular velocity of the tracked target is insufficient to leave the radar range.
+Missiles are completely ignored by the radar.
+
+## Missile guidance
+
+Both fighter and missile keep the last known target's position and velocity. If they don't have a known position/velocity they check the radio to see if one is being broadcast. If it is they use that.
+
+This works out so that the missiles are guided by the fighter until they are close enough to either another missile that is tracking the target or they are tracking the target directly.
+
+The missiles attempt to accelerate both to the target and to keep the target's perpendicular velocity at 0. They use a scaling factor that is inversely related to fuel left for how fast to accelerate toward the target compared to maintaining 0 perpendicular velocity. This was an attempt to keep enough fuel left to correct perpendicular velocity when the target appears more accurately on the radar. It seems like it is probably more effective to just accelerate at max speed until some threshold is reached since accelerating toward the target is less effective the less time the missile has left. It does sometimes have the effect of grouping missiles.
+
+The missiles stop accelerating when low on fuel because they are likely to be close enough to the target that the target's anti-missile system gets confused and blowing up is a waste.
+
+## Bullets
+
+The fighter uses the target's last known velocity and current velocity to estimate acceleration. It uses an iterative algorithm to guess where the target will be given this velocity and acceleration. It takes its own velocity into account along with bullet speed when deciding where to aim.
+
+I'm not sure why this method is less accurate than rlane's, but it was so inaccurate I didn't find it worthwhile to track missiles and shoot them down.
+
+## Movement
+
+The fighter attempts to orbit the arena. I implemented this poorly so it crashes on the outside sometimes.
+
 # stichinski
 
 ## Radar
