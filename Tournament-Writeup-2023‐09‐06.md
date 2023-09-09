@@ -14,10 +14,6 @@ The missiles are more sophisticated than the fighter (since this AI was original
 
 I think this AI was successful due to it being able to shoot down enemy missiles and get to close range. Against some opponents this resulted in gun kills and others were pushed off the edge of the world. There's a lot of room for improvement in this AI around its use of radar and positioning. I think it was able to find enemy fighters largely by following the trail of missiles fired at it.
 
-# sought-ant
-
-TODO
-
 # hopeful-quail
 
 ## Radar
