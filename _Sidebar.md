@@ -1,4 +1,6 @@
 - [**Home**](https://github.com/rlane/oort3/wiki)
 - [**Vector Math**](https://github.com/rlane/oort3/wiki/Vector-Math)
+- [**Example Code**](https://github.com/rlane/oort3/wiki/Example-Code)
+- [**External Editors**](https://github.com/rlane/oort3/wiki/External-Editors)
 - [**Advanced Topics**](https://github.com/rlane/oort3/wiki/Advanced-Topics)
 - [**Tournament Results**](https://github.com/rlane/oort3/wiki/Tournament-Results)
