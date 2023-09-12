@@ -84,7 +84,14 @@ TODO
 
 # rlane
 
-TODO
+My AI was largely the same as last time but had some bugs fixed:
+
+- Turn towards the center of the map instead of to 0 degrees when we haven't found the enemy yet.
+- Launch missiles from outside of guns range.
+- Missiles only lock on to enemy fighters.
+- Before radar contact, missiles fly toward target's predicted position assuming constant velocity.
+
+Next time it will get a bigger update!
 
 # derivator
 
