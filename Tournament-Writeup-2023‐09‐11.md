@@ -77,3 +77,15 @@ The idea was that constant acceleration would force enemy missiles to use more f
 If the fighter got too close to the edge of the arena it accelerates towards the origin.
 Again, the edge avoidance seems subpar.
 I have also been thinking about using the boost ability to dodge missiles, but I don't see that being any more effective than just shooting the missile instead.
+
+# hopeful-quail
+
+TODO
+
+# rlane
+
+TODO
+
+# derivator
+
+TODO
