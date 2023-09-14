@@ -95,4 +95,66 @@ Next time it will get a bigger update!
 
 # derivator
 
-TODO
+I had many ideas that I wanted to implement, but not that much time, which means that my code ended up being an unholy mess. I had my first AI capable of beating the default opponent for all 10 seeds just hours before the tournament deadline, so I'm happy to take co-last place :sweat_smile: I shall now give you my in-depth analysis of what went wrong, enhanced with data from my own local simulation of the tournament.
+
+## Movement
+This was definitely my biggest weakness. Movement was a complete afterthought and basically the last thing I implemented. My thought process amounted to "I guess I should probably move", so I decided on a primitive strategy of flying towards the center for a bit and then settling into an orbit. I had seen that people struggled with hitting the arena border in the first tournament, so I definitely wanted to avoid that. If the predicted position after a few seconds was outside the arena, I would face inwards and activate the boost.  
+With that in mind, I give you the following diagram:
+![borderbug](https://github.com/rlane/oort3/assets/2171264/73912211-857a-43db-b758-c375bd704f6c)
+
+Oops... This unfortunately led to many avoidable losses. In particular, sought-ant was able to beat me by a large margin simply by *waiting*, not moving at all:
+![derivator_sought-ant_ships](https://github.com/rlane/oort3/assets/2171264/2c19e73a-7e52-4137-8311-6a5b782fbb5c)  
+
+## Radar
+This was another weak point for me. While I was able to track targets with the radar quite well once identified, I chose my scanning distance way too small. This was another reason why waiting turned out to be such a good strategy against me. I had the most success against rlane, who was the only one who chose to attack head-on:  
+![derivator_rlane_ships](https://github.com/rlane/oort3/assets/2171264/75a71c55-781d-464c-a24e-ff2016dabb8d)
+
+By getting close and into radar range, he allowed me to get quite a few missile hits before I had the chance to destroy myself by hitting the arena wall:  
+
+![derivator_rlane_wins](https://github.com/rlane/oort3/assets/2171264/695c3b92-f40b-4954-a746-345f09444c11)
+
+I wanted to implement sophisticated tracking of multiple targets, but ended up just tracking the enemy fighter and one missile, using predicted positions and radio transmissions to reacquire lost targets and to allow for some ECM and point defense scanning.
+
+## Missiles
+My big plan was to create bunches of three missiles each that lay dormant and all spring to life at the same time, to overwhelm the opponent's defenses. Unfortunately the radar weakness described above meant that missiles would often continue to idle after they were supposed to activate:  
+![derivator_rlane_missile_vels](https://github.com/rlane/oort3/assets/2171264/4c942549-1474-45d3-ade7-b6bc4039f744)
+
+If the plan had worked better, you would be seeing three distinct acceleration phases 5, 10 and 15 seconds after launch as each bunch of 3 simultaneously accelerates, but instead it's very diffuse. The graph also shows the impact of my movement strategy: all of my missiles end with a similar maximum speed, whereas rlane's keep getting faster as his fighter gets faster later in the round.
+
+The guidance algorithm is not sophisticated at all. I had read hopeful-quails description of [accelerating to reduce the target's perpendicular velocity](https://github.com/rlane/oort3/wiki/Tournament-Writeup-2023%E2%80%9009%E2%80%9006#missile-guidance), so I implemented that very quickly and moved on. This can definitely be improved, but I think it worked well enough for now.
+
+## Radio
+I spent a disproportionate amount of time building a sophisticated system for sharing targeting information via the radio. It's encrypted and basically uncrackable, but I dare you to try ;) This was the first thing I built because I happened to feel inspired and I ended up not using it for very much. I do think it helped missiles to stay on target while also using ECM.
+
+## Coolness
+Another thing that I spent too much time on is making my AI say a "cool" fighter-pilot-jock-line before every match. This might seem entirely useless, but it's actually vitally important and I plan to expand on it for the next iteration.
+
+## Build system
+My AI ended up being around 850 LOC, and since coding in the browser and copy-pasting code between different scenarios is no fun, I needed a build system. Because I like suffering I chose GNU Make. This is my makefile:
+```Makefile
+codegen/%.rs: src/%.rs src/shiplib.rs
+	cargo test
+	cat $< >> $@
+	sed -i 's/crate:://g' $@ 
+	echo "mod shiplib {" >> $@
+	cat src/shiplib.rs >> $@
+	echo "}" >> $@
+
+all: codegen/fighter_duel.rs tutorial
+
+tutorial: codegen/tutorial/missiles.rs codegen/tutorial/radar.rs codegen/tutorial/deflection.rs
+
+clean:
+	rm -f codegen/*.rs
+	rm -f codegen/tutorial/*.rs
+```
+Being able to code in the browser is nice to get people hooked, but a better mechanism for *serious* work would be really nice.
+
+## Conclusion
+I definitely want to improve my AI and see if I can do better. It will be interesting to see how the recent buff to missiles plays out. Personally I think we haven't seen their full potential yet and looking at the stats for the matchup between the two top contenders stichinski and hopeful-quail, I'm not sure that they needed a buff:
+![hopeful-quail_stichinski_wins](https://github.com/rlane/oort3/assets/2171264/290d058d-f389-4a88-8bad-efdf7852d6fd)
+
+It seems that what is needed instead is a nerf to the arena walls :sweat_smile: At least it's nice to see that even first place winner stichinski was struggling with it:  
+![hopeful-quail_stichinski_ships](https://github.com/rlane/oort3/assets/2171264/5954adaf-4194-49d2-af58-08613cb50753)
+
+
