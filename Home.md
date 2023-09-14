@@ -8,7 +8,7 @@ For an introduction to the language check out [Rust By Example](https://doc.rust
 
 ## Next Steps
 
- - Complete a few tutorials starting with [tutorial01](https://oort.rs/scenario/tutorial01). tutorial05 is where it can get challenging!
+ - Complete a few tutorials starting with [tutorial01](https://oort.rs/scenario/tutorial_guns). tutorial05 is where it can get challenging!
  - Read up on the [API](https://docs.rs/oort_api).
  - Join the [Discord](https://discord.gg/vYyu9EhkKH).
  - Send in your feedback via Discord or a GitHub issue.
