@@ -80,7 +80,12 @@ I have also been thinking about using the boost ability to dodge missiles, but I
 
 # hopeful-quail
 
-TODO
+Changes from previous AI:
+- Fixed orbit movement so the fighter doesn't fly off screen ever.
+- Better aiming. (since this tournament I have improved this even further)
+- Re-conceptualized radar. Before radar would track the active target. Now all known contacts are saved and radar is used to update, filter, etc... the known contacts. One obvious benefit of this is tracking multiple targets simultaneously. My next planned step here is to start utilizing snr and rssi to determine the accuracy of contacts.
+- Updated radar transmissions to provide more information for missiles. Also encoded/encrypted messages such that they can be verified to prevent interpreting invalid messages from enemy team.
+- Implemented primitive shooting down missiles. (This has been greatly fixed since the tournament.) My anti-missile defense still seem much weaker than the competition. I'm not sure what I'm missing. It seems like a combination of being too eager to shoot missiles, not detecting them quickly enough, and not being accurate enough.
 
 # rlane
 
