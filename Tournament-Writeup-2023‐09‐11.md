@@ -1,4 +1,8 @@
-https://oort.rs/tournament/fighter_duel.20230911.9705
+[Oort](https://oort.rs) is a space fleet programming game where you write Rust code to control space fighters/cruisers/missiles/etc in combat with other players. This page contains deep dives into the AIs that competed in a tournament, by their creators.
+
+[Tournament results](https://oort.rs/tournament/fighter_duel.20230911.9705) (note that the current simulation may be different than at the time of the tournament)
+
+[Previous writeup](https://github.com/rlane/oort3/wiki/Tournament-Writeup-2023%E2%80%9009%E2%80%9006)
 
 # stichinksi
 
