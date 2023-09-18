@@ -1,3 +1,9 @@
+# 2023-09-18
+
+https://oort.rs/tournament/fighter_duel.20230918.4111
+
+Ranking: rlane, stichinski, hopeful-quail, derivator, sought-ant
+
 # 2023-09-11
 
 https://oort.rs/tournament/fighter_duel.20230911.9705
