@@ -26,6 +26,11 @@ Missiles randomly alternate between listening for updates from the friendly figh
 
 The fighter doesn't use its radar for jamming but the missiles do until they get within 12 km and start searching with their own radars. Since the missiles are often between the friendly and enemy fighters this can help break the enemy's lock.
 
+## Miscellaneous
+
+- Missiles consume target updates over radio if the SNR given in the message is higher than what the missile's own radar is returning.
+- Missiles fly to a spot slightly offset to the side of target in order to be harder to hit.
+
 # stichinski
 
 TODO
