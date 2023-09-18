@@ -4,7 +4,7 @@
 
 The fighter aims to fly in a circle around the origin, choosing the direction that takes it farther from the enemy fighter. The goal is to defeat missiles by running them out of fuel. I found this worked better than attempting to shoot down incoming missiles from a long distance, presumably because the main thrusters are much more powerful than the lateral ones and delaying turning to shoot at missiles means it can keep using the main thrusters to accelerate. It ignores missiles that are more than 2 km away or aren't headed right for us.
 
-After 120 seconds it abandons the evasive strategy and seeks towards the enemy fighter. It also tries to avoid the edge of the map.
+After 120 seconds it abandons the evasive strategy and seeks towards the enemy fighter. It also overrides normal movement to avoid the edge of the map.
 
 ## Radar
 
