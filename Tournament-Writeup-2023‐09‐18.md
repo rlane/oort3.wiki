@@ -37,7 +37,30 @@ TODO
 
 # hopeful-quail
 
-TODO
+1190 loc, 461 insertions(+), 237 deletions(-)\
+Changes: 
+- Fix bug that caused missiles to attempt to collide with the map origin. This made missiles basically useless in previous tournament.
+- Implement shaped charge missile logic.
+    The explosive shaped charge creates is
+```rust
+    pub const MISSILE_WARHEAD: Warhead = Warhead {
+        // count: 20,
+        // mass: 0.05,
+        width: 0.4,
+        speed: 1e3,
+        ttl: 0.2,
+    };
+
+```
+   Pretends this is a normal bullet/gun and re-uses the existing bullet aiming logic.
+- Filter contacts that have nonsensical velocities or nonsensical positions.
+- Fix aiming solution to be much more reliable and accurate. Previous algorithm often didn't converge before hitting the iteration limit.
+- Missiles were implemented to lazily seek only contacts that they knew about. Because of rlane's jamming, this resulted in missiles seeking the target for a short while, getting closer to rlane's missiles than the fighter, and then losing the contact after the timeout because they couldn't receive a new contact update from the fighter before they got close enough to reacquire themselves.
+- Fixed bug that sometimes prevented properly scanning contacts.
+- Added random chance (50%) to send contacts on the radio to help deal with the contention of missiles and fighters both broadcasting contacts.
+- Emojis and unicode in debug output.
+- Bullets only fire if within a given angle.
+- Missiles remember contacts for `10` ticks instead of default `60`.
 
 # derivator
 
