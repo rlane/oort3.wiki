@@ -64,4 +64,16 @@ Changes:
 
 # derivator
 
-TODO
+For this tournament I wanted to track the effect my changes had on my win rate, so I modified the tournament binary to not play the full tournament but only evaluate my AI against the rest:
+
+![image](https://github.com/rlane/oort3/assets/2171264/bc55a00c-9c0e-4340-b6c6-071b615a80c9)
+
+Unfortunately I couldn't test against hopeful-quail before the tournament, because an API update broke his code and it wouldn't compile anymore. 
+It was fun to see how improving the weak points I identified in my previous writeup improved my win rate substantially, but this led to a big temptation to keep chasing easy wins with small incremental improvements, when I had really wanted to make more substantial changes.
+
+Some possibly interesting observations:
+* The missile update that made the shaped charge ability the default behavior really hurt me for some reason, putting me at half my previous winrate against rlane from the get go. Adapting to the update is what gave me my biggest gains against him.
+* Since missiles don't explode anymore when out of fuel, I tried removing the check that prevents them from doing so, but curiously that actually reduced my winrate against stichinski.
+* I did ok against the others, but rlane wiped the floor with everyone. Overall my AI still has many huge flaws, e.g.:
+* Due to a flaw in my radar logic, I do substantially worse when playing on the right side of the map.
+* I don't think rlane's jamming affected me that much, because I had countermeasures in place, but mostly because I always died too fast for it to matter.
