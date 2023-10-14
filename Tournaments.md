@@ -1,0 +1,5 @@
+Tournaments are one of the Oort endgames (the other being Challenge scenarios like [Planetary Defense](https://oort.rs/scenario/planetary_defense)). They are symmetric PvP scenarios where your AI fights against another player's (example: [Fighter Duel](https://oort.rs/scenario/fighter_duel)). Each pair of players in the tournaments are simulated against each other and the results summarized in an [Elo-like](https://en.wikipedia.org/wiki/Glicko_rating_system) score.
+
+To enter a tournament, first defeat the reference AI in the scenario. Then in the "Mission Complete" screen, click the "Submit to tournament" button. Submissions to the tournament generally close at 9 PM Pacific on Sundays. The tournament will be run shortly afterwards and the results posted to Discord. From the results page players can run simulations for any pair of AIs from the tournament, or run simulations pitting their own AI against a tournament player's.
+
+Discord roles (username colors) are awarded for entering, winning, or taking second place in a tournament.
