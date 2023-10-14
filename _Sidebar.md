@@ -1,4 +1,5 @@
 - [**Home**](https://github.com/rlane/oort3/wiki)
+- [**Learning Resources**](https://github.com/rlane/oort3/wiki/Learning-Resources)
 - [**Vector Math**](https://github.com/rlane/oort3/wiki/Vector-Math)
 - [**Example Code**](https://github.com/rlane/oort3/wiki/Example-Code)
 - [**External Editors**](https://github.com/rlane/oort3/wiki/External-Editors)
