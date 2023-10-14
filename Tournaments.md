@@ -3,3 +3,5 @@ Tournaments are one of the Oort endgames (the other being Challenge scenarios li
 To enter a tournament, first defeat the reference AI in the scenario. Then in the "Mission Complete" screen, click the "Submit to tournament" button. Submissions to the tournament generally close at 9 PM Pacific on Sundays. The tournament will be run shortly afterwards and the results posted to Discord. From the results page players can run simulations for any pair of AIs from the tournament, or run simulations pitting their own AI against a tournament player's.
 
 Discord roles (username colors) are awarded for entering, winning, or taking second place in a tournament.
+
+See the [Tournament Results](https://github.com/rlane/oort3/wiki/Tournament-Results) page for previous tournament results, including writeups where the top players share their techniques.
