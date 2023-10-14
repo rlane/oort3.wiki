@@ -4,4 +4,5 @@
 - [**Example Code**](https://github.com/rlane/oort3/wiki/Example-Code)
 - [**External Editors**](https://github.com/rlane/oort3/wiki/External-Editors)
 - [**Advanced Topics**](https://github.com/rlane/oort3/wiki/Advanced-Topics)
+- [**Tournaments**](https://github.com/rlane/oort3/wiki/Tournaments)
 - [**Tournament Results**](https://github.com/rlane/oort3/wiki/Tournament-Results)
