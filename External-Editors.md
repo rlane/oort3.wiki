@@ -11,3 +11,15 @@ cargo add oort_api
 ``` 
 
 Then replace the code in src/lib.rs with the starter code for the scenario you're working on.
+
+## Optional: Bundle multiple files
+
+While the web UI only supports a single file in the editor, there's a tool that can be used to combine multiple files together. This can let you work with smaller, more manageable files, and share code between AIs.
+
+After cloning the repo, run:
+
+```
+cargo oort-bundler --watch -o bundled.rs path/to/a.rs path/to/b.rs
+```
+
+This will watch the given files for changes and write to `bundled.rs`. You can then use the "Link to file on disk" option in Oort on `bundled.rs`.
