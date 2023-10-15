@@ -14,7 +14,9 @@ Then replace the code in src/lib.rs with the starter code for the scenario you'r
 
 ## Optional: Bundle multiple files
 
-While the web UI only supports a single file in the editor, there's a tool that can be used to combine multiple files together. This can let you work with smaller, more manageable files, and share code between AIs.
+While the web UI only supports a single file in the editor, there are tools that can be used to combine multiple files together. This can let you work with smaller, more manageable files, and share code between AIs.
+
+### Using oort-bundler
 
 After cloning the repo, run:
 
@@ -23,3 +25,39 @@ cargo oort-bundler --watch -o bundled.rs path/to/a.rs path/to/b.rs
 ```
 
 This will watch the given files for changes and write to `bundled.rs`. You can then use the "Link to file on disk" option in Oort on `bundled.rs`.
+
+### Using rust-sourcebundler
+
+Using rust-sourcebundler you can bundle all files in a crate into a single rust file.
+
+1. Add [rust-sourcebundler](https://github.com/lpenz/rust-sourcebundler) as a build dependency to your Cargo.toml:
+
+```toml
+[build-dependencies]
+rustsourcebundler = { git = "https://github.com/lpenz/rust-sourcebundler", rev = "fbc017eeb3aa5c53ee5f6d15aff4d7f9d567430b" }
+```
+
+2. Add an input file for rust-sourcebundler to read, e.g. `src/bundle_input.rs`:
+
+```rust
+extern crate my_oort_ai;
+pub use my_oort_ai::Ship;
+```
+
+3. Add a build.rs file to run rust-sourcebundler and output a bundled file:
+
+```rust
+use std::path::Path;
+extern crate rustsourcebundler;
+use rustsourcebundler::Bundler;
+
+fn main() -> Result<(), Box<dyn std::error::Error>> {
+    let mut bundler: Bundler =
+        Bundler::new(Path::new("src/bundle_input.rs"), Path::new("target/bundle_output.rs"));
+    bundler.crate_name("oort_ai");
+    bundler.run();
+    Ok(())
+}
+```
+
+4. Load `bundle_output.rs` into the Oort editor.
