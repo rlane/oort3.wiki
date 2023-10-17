@@ -46,7 +46,7 @@ pub use myai::Ship;
 
 3. Add a build.rs file and add it to Cargo.toml to run rust-sourcebundler and output a bundled file:
 
-build.rs
+build.rs:
 ```rust
 use std::path::Path;
 extern crate rustsourcebundler;
