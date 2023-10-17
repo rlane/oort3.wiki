@@ -40,8 +40,8 @@ rustsourcebundler = { git = "https://github.com/lpenz/rust-sourcebundler", rev =
 2. Add an input file for rust-sourcebundler to read, e.g. `src/bundle_input.rs`:
 
 ```rust
-extern crate my_oort_ai; // this must match the package name in Cargo.toml
-pub use my_oort_ai::Ship;
+extern crate myai; // this must match the package name in Cargo.toml
+pub use myai::Ship;
 ```
 
 3. Add a build.rs file to run rust-sourcebundler and output a bundled file:
@@ -54,7 +54,7 @@ use rustsourcebundler::Bundler;
 fn main() -> Result<(), Box<dyn std::error::Error>> {
     let mut bundler: Bundler =
         Bundler::new(Path::new("src/bundle_input.rs"), Path::new("target/bundle_output.rs"));
-    bundler.crate_name("my_oort_ai"); // again this must match the name in Cargo.toml
+    bundler.crate_name("myai"); // again this must match the name in Cargo.toml
     bundler.run();
     Ok(())
 }
