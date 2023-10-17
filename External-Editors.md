@@ -44,8 +44,9 @@ extern crate myai; // this must match the package name in Cargo.toml
 pub use myai::Ship;
 ```
 
-3. Add a build.rs file to run rust-sourcebundler and output a bundled file:
+3. Add a build.rs file and add it to Cargo.toml to run rust-sourcebundler and output a bundled file:
 
+build.rs
 ```rust
 use std::path::Path;
 extern crate rustsourcebundler;
@@ -60,4 +61,14 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-4. Load `bundle_output.rs` into the Oort editor.
+Cargo.toml:
+```toml
+[package]
+name = "myai"
+build = "build.rs"
+# ...
+```
+
+4. run `cargo build`
+
+5. Load `target/bundle_output.rs` into the Oort editor.
