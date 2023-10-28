@@ -1,3 +1,33 @@
+# 2023-10-23
+
+https://oort.rs/tournament/fighter_duel.20231023.9071
+
+Ranking: rlane, 0e4ef622, hopeful-quail
+
+# 2023-10-16
+
+https://oort.rs/tournament/fighter_duel.20231016.2437
+
+Ranking: rlane, hopeful-quail, simplytyped
+
+# 2023-10-09
+
+https://oort.rs/tournament/fighter_duel.20231009.6845
+
+Ranking: rlane, hopeful-quail, derivator
+
+# 2023-10-02
+
+https://oort.rs/tournament/fighter_duel.20231002.3430
+
+Ranking: rlane, hopeful-quail, derivator
+
+# 2023-09-25
+
+https://oort.rs/tournament/fighter_duel.20230925.6408
+
+Ranking: rlane, derivator, hopeful-quail
+
 # 2023-09-18
 
 https://oort.rs/tournament/fighter_duel.20230918.4111
