@@ -1,3 +1,7 @@
+# 2023-10-30
+
+https://oort.rs/tournament/fighter_duel.20231030.3293
+
 # 2023-10-23
 
 https://oort.rs/tournament/fighter_duel.20231023.9071
