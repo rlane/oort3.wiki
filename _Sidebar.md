@@ -1,7 +1,7 @@
 - [**Home**](https://github.com/rlane/oort3/wiki)
 - [**Learning Resources**](https://github.com/rlane/oort3/wiki/Learning-Resources)
     - [**The Physics of Oort**](https://github.com/rlane/oort3/wiki/The-Physics-of-Oort)
-    - [**Gas And CPU Limits**](https://github.com/rlane/oort3/wiki/Gas-and-CPU-Limits)
+    - [**Gas And CPU Limits**](https://github.com/rlane/oort3/wiki/CPU-and-Memory-Limits)
     - [**Vector Math**](https://github.com/rlane/oort3/wiki/Vector-Math)
     - [**Example Code**](https://github.com/rlane/oort3/wiki/Example-Code)
     - [**Advanced Topics**](https://github.com/rlane/oort3/wiki/Advanced-Topics)
