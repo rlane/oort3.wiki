@@ -1,4 +1,3 @@
-## Gas/CPU Limits
 Each ship is limited to 1 million WASM instructions per tick. This is also referred to as your ship's "gas". If you have three ships, then each ship individually has a limit of 1 million WASM instructions per tick. When you overrun that limit, your ship will display an exploding animation and cease to move. The game will inform you "Crashed: Ship exceeded maximum number of instructions".
 
 ## I Hit The CPU Limit. Now What?
