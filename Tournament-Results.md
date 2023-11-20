@@ -1,3 +1,9 @@
+# 2023-11-20
+
+https://oort.rs/tournament/fighter_duel.20231120.8611
+
+https://oort.rs/tournament/mini_fleet.20231120.308
+
 # 2023-11-13
 
 https://oort.rs/tournament/fighter_duel.20231113.6138
