@@ -29,3 +29,17 @@ There's a similar `tournament` binary in the repo that competes each AI against 
 ```
 cargo run --bin tournament run-unofficial fighter_duel --rounds 100 shared/builtin_ai/src/reference.rs fighter_duel.20230911.9705.stichinski fighter_duel.20230911.9705.rlane
 ```
+
+# Running custom simulations in the browser
+
+You can craft URLs of the form `https://oort.rs/scenario/SCENARIO_NAME?player0=PLAYER0&player1=PLAYER1&seed=SEED`, replacing the placeholders as described below.
+
+- SCENARIO_NAME: e.g. "fighter_duel". The full list can be found [here](https://github.com/rlane/oort3/blob/4f12510e842395e6d3ee2e004d6abf9b59423691/shared/simulator/src/scenario/mod.rs#L129).
+- PLAYER0/PLAYER1: A shortcode for an uploaded AI. There are several formats:
+  - `leaderboard:USERNAME:SCENARIO_NAME` - The leaderboard entry for the given user and scenario.
+  - `tournament:USERNAME:SCENARIO_NAME` - The most recent tournament entry for the given user and scenario.
+  - `TOURNAMENT_ID:USERNAME` - A user's entry into a previous tournament.
+  - Random string generated when clicking the "Copy shortcode" button on the Mission Complete screen.
+- SEED: An integer that determines all randomness in the game.
+
+Example: https://oort.rs/scenario/fighter_duel?player0=tournament:rlane:fighter_duel&player1=tournament:0e4ef622:fighter_duel&seed=10
