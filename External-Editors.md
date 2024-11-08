@@ -1,4 +1,4 @@
-You can use any editor with Oort. After creating a Rust file in Vim/VSCode/etc, right click in the Oort editor and hit "Link to a file on disk". On Chrome, this will pop up an open dialog where you can select the file. On Firefox, it will create a target for you to drag-and-drop the file onto ([ripdrag](https://github.com/nik012003/ripdrag) is useful for this). After this the game will re-read the file from disk every second and the built-in editor will be read-only. You can end this by selecting "Unlink from a file on disk".
+You can use any editor with Oort. After creating a Rust file in Vim/VSCode/etc, right click in the Oort editor and hit "Link to file(s) on disk". On Chrome, this will pop up an open dialog where you can select the file. On Firefox, it will create a target for you to drag-and-drop the file onto ([ripdrag](https://github.com/nik012003/ripdrag) is useful for this). After this the game will re-read the file from disk every second. You can end this by clicking "unlink".
 
 ## Optional: Create a Rust crate
 
@@ -12,7 +12,31 @@ cargo add oort_api
 
 Then replace the code in src/lib.rs with the starter code for the scenario you're working on.
 
-## Optional: Bundle multiple files
+## Optional: Multiple files
+
+As your AIs get larger it's useful to split libraries into separate files and share them between different AIs. You can add additional files following the Rust crate structure. Example:
+
+**lib.rs:**
+```rust
+pub mod guidance;
+pub mod fighter_duel;
+```
+
+**guidance.rs:**
+```rust
+pub fn seek_to_target(...) {}
+```
+
+**fighter_duel.rs:**
+```rust
+use crate::guidance;
+```
+
+When linking to a file you'd then select all three files instead of just lib.rs. Or, you can use "Link to directory" which watches an entire directory. The UI will show  a select box to pick the file with the Ship implementation you want to use. It defaults to SCENARIO_NAME.rs.
+
+Subdirectories are not yet supported. 
+
+## Optional: Using a bundler
 
 While the web UI only supports a single file in the editor, there are tools that can be used to combine multiple files together. This can let you work with smaller, more manageable files, and share code between AIs.
 
