@@ -36,9 +36,9 @@ When linking to a file you'd then select all three files instead of just lib.rs.
 
 Subdirectories are not yet supported. 
 
-## Optional: Using a bundler
+## Optional: Using a bundler (deprecated)
 
-While the web UI only supports a single file in the editor, there are tools that can be used to combine multiple files together. This can let you work with smaller, more manageable files, and share code between AIs.
+There are other tools that can be used to combine multiple files together.
 
 ### Using oort-bundler
 
