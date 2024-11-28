@@ -24,6 +24,8 @@ cargo run --bin battle fighter_duel shared/builtin_ai/src/reference.rs fighter_d
 
 This will run simulations pitting the first AI against each of the others and output the win/loss/draw stats and example seeds for each pairing.
 
+The `--json` flag can be used to get machine-readable output.
+
 There's a similar `tournament` binary in the repo that competes each AI against the others and outputs a ranking, exactly like the official tournaments:
 
 ```
