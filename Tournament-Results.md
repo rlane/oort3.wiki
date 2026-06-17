@@ -1,3 +1,19 @@
+# 2026-06-17
+
+https://oort.rs/tournament/fighter_duel.20260617.5123
+
+# 2026-06-13
+
+https://oort.rs/tournament/fighter_duel.20260613.851
+
+# 2026-06-01
+
+https://oort.rs/tournament/fighter_duel.20260601.3492
+
+# 2024-01-15
+
+https://oort.rs/tournament/fighter_duel.20240115.436
+
 # 2023-11-20
 
 https://oort.rs/tournament/fighter_duel.20231120.8611
